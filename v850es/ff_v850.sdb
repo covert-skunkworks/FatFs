@@ -1,0 +1,59 @@
+[SdbInfo]
+Ver=5
+[uart_v850es.c]
+T=67406994
+1=uart_v850es.h
+[xprintf.c]
+T=67406994
+1=xprintf.h
+2=..\..\..\Program Files\NEC Electronics Tools\CA850\V3.50\inc850\string.h
+3=..\..\..\Program Files\NEC Electronics Tools\CA850\V3.50\inc850\stdarg.h
+4=..\..\..\Program Files\NEC Electronics Tools\CA850\V3.50\inc850\math.h
+[ff.c]
+T=6846369a
+1=..\..\..\Program Files\NEC Electronics Tools\CA850\V3.50\inc850\string.h
+2=ff.h
+3=diskio.h
+4=..\..\..\Program Files\NEC Electronics Tools\CA850\V3.50\inc850\stdarg.h
+5=..\..\..\Program Files\NEC Electronics Tools\CA850\V3.50\inc850\math.h
+[ffunicode.c]
+T=6367313e
+1=ff.h
+[main.c]
+T=6852239e
+1=..\..\..\Program Files\NEC Electronics Tools\CA850\V3.50\inc850\string.h
+2=uart_v850es.h
+3=xprintf.h
+4=ff.h
+5=diskio.h
+[mmc_v850es.c]
+T=67406994
+1=v850es.h
+2=diskio.h
+[uart_v850es.h]
+T=67406994
+1=v850es.h
+[v850es.h]
+T=67406994
+[xprintf.h]
+T=67406994
+[ff.h]
+T=6846365a
+1=ffconf.h
+2=..\..\..\Program Files\NEC Electronics Tools\CA850\V3.50\inc850\float.h
+[ffconf.h]
+T=68523524
+[diskio.h]
+T=67406994
+1=ff.h
+[..\..\..\Program Files\NEC Electronics Tools\CA850\V3.50\inc850\string.h]
+T=4c3d47d4
+1=..\..\..\Program Files\NEC Electronics Tools\CA850\V3.50\inc850\stddef.h
+[..\..\..\Program Files\NEC Electronics Tools\CA850\V3.50\inc850\stddef.h]
+T=4c3d47d4
+[..\..\..\Program Files\NEC Electronics Tools\CA850\V3.50\inc850\stdarg.h]
+T=4c3d47d4
+[..\..\..\Program Files\NEC Electronics Tools\CA850\V3.50\inc850\math.h]
+T=4c3d47d4
+[..\..\..\Program Files\NEC Electronics Tools\CA850\V3.50\inc850\float.h]
+T=4c3d47d4
